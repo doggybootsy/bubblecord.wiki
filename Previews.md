@@ -17,6 +17,7 @@
 <p align="left">
     <img src="https://github.com/doggybootsy/bubblecord/blob/main/Preview/Screen%20Shot%202021-03-13%20at%2012.00.17%20AM.png?raw=true">
 </p>
+
 # Settings
 
 ### biggest
