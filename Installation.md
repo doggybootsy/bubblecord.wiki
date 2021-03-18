@@ -8,4 +8,4 @@ So far this Theme works on [Powercord](https://github.com/powercord-org/powercor
 Go to the [Theme File](https://raw.githubusercontent.com/doggybootsy/bubblecord/main/Bubblecord.theme.css) and do Ctrl+s or Command+s
 
 ### Stylus
-Chrome: [Link](https://github.com/doggybootsy/bubblecord/raw/main/index.user.css) 
+Stylus link: [Link](https://github.com/doggybootsy/bubblecord/raw/main/index.user.css) 
