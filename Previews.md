@@ -1,4 +1,3 @@
-### BD will be slightly different it wont have the home button split it.
 ### And the emojis aren't in the theme i forgot to remove it
 
 # Main screen
